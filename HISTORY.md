@@ -1,5 +1,11 @@
 # Publication record
 
+## v0.3.0 · Affine origins
+
+[Paper](https://github.com/zh3nggg/grail-spacetime/blob/b3484379aafe9faf17c245ccd24d4f7cb4ad5156/projects/optics/origins.md) · [Classification](https://github.com/zh3nggg/grail-spacetime/blob/b3484379aafe9faf17c245ccd24d4f7cb4ad5156/theory/Gpt/GravityAuditOriginTheorem.lean) · [Plane waves](https://github.com/zh3nggg/grail-spacetime/blob/b3484379aafe9faf17c245ccd24d4f7cb4ad5156/theory/Gpt/GravityAuditOriginObserved.lean)
+
+The strict positivity sets are exactly the Fσ null sets. A single schedule works for all realisations. The examples violate the null energy condition.
+
 ## v0.2.2 · The exact witness number
 
 [Section 7.1](https://github.com/zh3nggg/grail-spacetime/blob/122d06b2b13bfcf00ec11e7ee9bd376426932242/projects/optics/windows.md#71-the-sharp-test-size) · [Lean theorem](https://github.com/zh3nggg/grail-spacetime/blob/122d06b2b13bfcf00ec11e7ee9bd376426932242/theory/Gpt/RootParityExact.lean)
