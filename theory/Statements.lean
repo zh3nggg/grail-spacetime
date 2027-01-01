@@ -405,6 +405,47 @@ import Gpt
 #check Gravity.Windows.Widths.least_witness_size
 #print axioms Gravity.Windows.Widths.least_witness_size
 
+#check Gravity.Windows.Widths.ParityLower.with_z
+#print axioms Gravity.Windows.Widths.ParityLower.with_z
+#check Gravity.Windows.Widths.ParityLower.with_w
+#print axioms Gravity.Windows.Widths.ParityLower.with_w
+#check Gravity.Windows.Widths.ParityLower.z_w
+#print axioms Gravity.Windows.Widths.ParityLower.z_w
+#check Gravity.Windows.Widths.ParityLower.separate
+#print axioms Gravity.Windows.Widths.ParityLower.separate
+#check Gravity.Windows.Widths.ParityLower.line_contacts
+#print axioms Gravity.Windows.Widths.ParityLower.line_contacts
+#check Gravity.Windows.Widths.ParityLower.impossible
+#print axioms Gravity.Windows.Widths.ParityLower.impossible
+#check Gravity.Windows.Widths.ParityLower.feasible
+#print axioms Gravity.Windows.Widths.ParityLower.feasible
+#check Gravity.Windows.Widths.ParityLower.possible_iff
+#print axioms Gravity.Windows.Widths.ParityLower.possible_iff
+#check Gravity.Windows.Widths.ParityLower.minimal
+#print axioms Gravity.Windows.Widths.ParityLower.minimal
+#check Gravity.Windows.Widths.ParityLower.lower
+#print axioms Gravity.Windows.Widths.ParityLower.lower
+#check Gravity.Windows.Widths.Parity.odd_impossible
+#print axioms Gravity.Windows.Widths.Parity.odd_impossible
+#check Gravity.Windows.Widths.ParityUpper.consistent
+#print axioms Gravity.Windows.Widths.ParityUpper.consistent
+#check Gravity.Windows.Widths.ParityUpper.small_conflict
+#print axioms Gravity.Windows.Widths.ParityUpper.small_conflict
+#check Gravity.Windows.Widths.ParityUpper.shorter
+#print axioms Gravity.Windows.Widths.ParityUpper.shorter
+#check Gravity.Windows.Widths.even_witness_size
+#print axioms Gravity.Windows.Widths.even_witness_size
+#check Gravity.Windows.Widths.parity_witness_size
+#print axioms Gravity.Windows.Widths.parity_witness_size
+#check Gravity.Windows.Widths.two_le_witness_size
+#print axioms Gravity.Windows.Widths.two_le_witness_size
+#check Gravity.Windows.Widths.endpoint_witness_size
+#print axioms Gravity.Windows.Widths.endpoint_witness_size
+#check Gravity.Windows.Widths.exact_witness_size
+#print axioms Gravity.Windows.Widths.exact_witness_size
+#check Gravity.Windows.Widths.witness_size_iff
+#print axioms Gravity.Windows.Widths.witness_size_iff
+
 /- shells -/
 #check Gravity.Flash.Pulse.Far.classification
 #print axioms Gravity.Flash.Pulse.Far.classification

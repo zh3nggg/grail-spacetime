@@ -2,7 +2,7 @@
 
 Use this directory as its own Lean project. The compact reconstruction proof in [lean](../lean) has a separate entry point. Both projects pin Lean 4.37.1 and the same Mathlib snapshot. The projects are checked separately.
 
-The manuscript appendices index 440 distinct declarations across 563 project modules. These include supporting definitions and intermediate results. They are not 440 independent research results. [Gpt.lean](Gpt.lean) imports the 17 maximal modules. [Statements.lean](Statements.lean) checks every listed name and prints its axioms.
+The manuscript appendices index 460 distinct declarations across 571 project modules. These include supporting definitions and intermediate results. They are not 460 independent research results. [Gpt.lean](Gpt.lean) imports the 17 maximal modules. [Statements.lean](Statements.lean) checks every listed name and prints its axioms.
 
 ## Rebuild
 
@@ -15,7 +15,7 @@ lake build Gpt
 lake env lean -DwarningAsError=true Statements.lean
 ```
 
-The internal audit used source-matched, independently compiled objects and a combined kernel replay for the original 560 modules. The fixed-span extension was checked against the shear paper’s dependency closure in a separate replay. It also checked the entry modules directly with the pinned compiler. These instructions describe a fresh build for the reader. Our audit reused dependencies and did not time a cold Lake build. File hashes cover source inputs, not machine-specific build products.
+The internal audit used source-matched, independently compiled objects and a combined kernel replay for the original 560 modules. The fixed-span extensions were checked by replaying the shear paper’s dependency closure, most recently 119 modules with 77 named checks for the exact witness result. It also checked the entry modules directly with the pinned compiler. These instructions describe a fresh build for the reader. Our audit reused dependencies and did not time a cold Lake build. File hashes cover source inputs, not machine-specific build products.
 
 ## Interpretation
 

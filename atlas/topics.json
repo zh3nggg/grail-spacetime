@@ -71,7 +71,7 @@
       "extras": [
         "Gpt.RootWindowExample",
         "Gpt.RootWindowPointOptimal",
-        "Gpt.RootMarkSpan"
+        "Gpt.RootParityExact"
       ]
     },
     {

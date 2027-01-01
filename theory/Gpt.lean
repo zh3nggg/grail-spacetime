@@ -7,7 +7,7 @@ import Gpt.GravityAuditPlane
 import Gpt.GrailQFinal
 import Gpt.RootWindowExample
 import Gpt.RootWindowPointOptimal
-import Gpt.RootMarkSpan
+import Gpt.RootParityExact
 import Gpt.GravityAuditPulseFar
 import Gpt.GravityLaunchTransfer
 import Gpt.GravityLaunchAperture

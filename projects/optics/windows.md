@@ -4,7 +4,7 @@
 
 Observe a light beam on a segment of length $21/10$. Suppose its mean squared shear stays within one per cent of a reference value on every interval of length at least one inside the segment. On an interval of length one tenth, the mean can be **twenty-one per cent** above or below the reference. Both extremes occur for smooth four-dimensional vacuum metrics. The short interval can be chosen in advance.
 
-It is harder to prescribe several readings for a single beam. Pairwise inequalities determine exactly which lists of cumulative readings can be approximated arbitrarily closely. On the boundary of this region a derivative constraint enters. When every long interval is tested, the extra information needed is a choice between two slopes at each marked point. A chain of equalities can carry incompatible slope requirements over arbitrarily many points. In fact every odd number from three onwards occurs as the size of a minimal inconsistent list.
+It is harder to prescribe several readings for a single beam. Pairwise inequalities determine exactly which lists of cumulative readings can be approximated arbitrarily closely. On the boundary of this region a derivative constraint enters. When every long interval is tested, the extra information needed is a choice between two slopes at each marked point. A chain of equalities can carry incompatible slope requirements over arbitrarily many points. In fact every odd number from three onwards occurs as the size of a minimal inconsistent list. At a fixed span the largest such conflict depends on the parity of the rounded number of minimum window lengths.
 
 We first describe the optical model and the precise interval of possible short readings. We then derive the finite-data tests, including the distinction between approximation, stable realisation and exact realisation.
 
@@ -310,7 +310,7 @@ $$
 
 Each pair can be realised by a smooth vacuum model on the specified interval. The first spacing $2/5$ carries mass $16/25$, exactly the upper linear bound. The second spacing $2/5$ carries mass $4/25$, exactly the lower linear bound. The middle point would need both $11/10$ and $9/10$ as its slope. Thus no common beam realises the list. See `Gravity.Windows.Widths.Triple.pairwise_incomplete`.
 
-**Theorem 5 (no uniform finite test size).** For every even $N\ge2$ there is an inconsistent list of $N+1$ marks such that deleting any one mark restores exact realisability. The examples have $L=1$, $\eta=1/10$, $R=N+3$, $\alpha=R^{-2}$. The observation span therefore grows with the list. For fixed $R/L$ a finite bound follows directly from Theorem 4, as shown below. The quantitative bound below does not settle the optimal additive term.
+**Theorem 5 (no uniform finite test size).** For every even $N\ge2$ there is an inconsistent list of $N+1$ marks such that deleting any one mark restores exact realisability. The examples have $L=1$, $\eta=1/10$, $R=N+3$, $\alpha=R^{-2}$. The observation span therefore grows with the list. For fixed $R/L$ a finite bound follows directly from Theorem 4, as shown below. Section 7.1 determines the exact answer.
 
 **Corollary (fixed span).** Under the hypotheses of Theorem 4 every inconsistent list contains an inconsistent sublist of size at most $\lceil 2R/L\rceil+2$.
 
@@ -347,6 +347,60 @@ $$
 All positions are interior. For any positive gap $t=X_i-X_j$ we have $t\ge1$. The two long-window inequalities reduce to $-t\le\delta_i-\delta_j\le t$ after cancellation of the strictly positive factor $L\eta$. The equality tests are unchanged, since the critical spacing is exactly $t=1$ and both slope choices are positive. Thus the same obstruction and the same assignments after deleting a mark work at every such tolerance. The Lean proof also covers resampling with duplicate marks. See `Gravity.Windows.Widths.Chain.Scaled.possible_iff` and `Gravity.Windows.Widths.Chain.Scaled.minimal`.
 
 Choose $N=2\lfloor(D-3)/2\rfloor$. Then $N+2\le D-1<A$ and $N+1\ge D-3$. The resulting list is inconsistent but every smaller sublist is realisable. Together with the finite upper bound this proves the claim. See `Gravity.Windows.Widths.Chain.Scaled.lower`.
+
+### 7.1. The sharp test size
+
+**Theorem 7 (exact witness size).** Use every interval of length at least $L$ in $[-R,R]$, with $L>0$. Assume $A=2R/L\ge3$, $0\le\eta\le1$, $\alpha>0$ and $(1+\eta)\alpha R^2<2$. The marks lie in the open interval and repeated positions are allowed. With $D=\lceil A\rceil$, the least uniform witness size is
+$$
+ H =
+ \begin{cases}
+ 2 & \eta=0\text{ or }\eta=1,\\
+ D+2 & 0<\eta<1,\quad D\text{ odd},\\
+ D+1 & 0<\eta<1,\quad D\text{ even}.
+ \end{cases}
+$$
+
+In particular, at positive tolerance strictly below one, $H$ is the largest odd integer at most $D+2$. A test with budget $j$ works for all finite lists exactly when $j\ge H$. Each sublist may use its own vacuum beam. All readings in any one realisation must come from the same beam with the same vertex. See `Gravity.Windows.Widths.exact_witness_size` and `Gravity.Windows.Widths.witness_size_iff`.
+
+For example, at $A=3$ and $A=4$ one needs five marks when $0<\eta<1$. An arbitrarily small increase past four raises the worst case to seven. This statement concerns exact readings. No minimum separation between distinct positions is assumed.
+
+**Endpoint tolerances.** At $\eta=0$ the two allowed labels coincide. At $\eta=1$ the lower label is zero and strict positivity excludes it. In either case all feasible pairs use a single common slope, so the pairwise tests assemble by Theorem 4. A single mark is always possible. Two different readings at the same position give a two-mark obstruction. See `Gravity.Windows.Widths.endpoint_witness_size`.
+
+**Why parity matters.** For $0<\eta<1$ put $X/L=x$ and $Y/L=x+\eta h$, allowing additive constants in both coordinates. Write $d>0$ for an ordered gap in $x$ and $b$ for the matching increment in $h$. The two slopes are $1+s\eta$ with $s=\pm1$. Theorem 4 gives the following rules.
+
+| Gap | Numerical constraints | Contact rule |
+|---|---|---|
+| $d>1$ | $\lvert b\rvert\le d$ | $b=sd$ forces $s$ at both ends. |
+| $d=1$ | $\lvert b\rvert\le1$ | $\lvert b\rvert=1$ requires equal signs. |
+| $0<d<1$ | $\lvert b\rvert\le d+2$ and $0<d+\eta b<1+\eta$ | $b=s(d+2)$ forces $s$ at both ends. |
+
+Remove duplicate copies of identical marks. Equal positions with different readings or a failed numerical test yield a conflict on two marks. Otherwise connect the unit gaps that require equal signs. A consistent choice exists unless some component receives opposite prescriptions. Choose a shortest path between opposite prescriptions, including a path of length zero if both occur at one mark. A simple path of unit steps on a line is monotone. After translation its positions are $0,\ldots,k$. Keep these $k+1$ marks and at most two other marks that force the endpoint signs. The result remains inconsistent.
+
+As $k<A$, this proves $H\le D+2$. For even $D$ it suffices to rule out $k=D-1$, which would be odd and at least three. In that case $A\le k+1$. The consecutive height increments $\sigma_i=h_i-h_{i-1}$ are signs. Two equal consecutive signs $s$ would force $s$ across their combined gap of two. One end of this new forcing pair would be closer to an opposite prescription, contradicting minimality. Thus the increments alternate. Set $h_0=0$, so $h_2=0$.
+
+Let $s$ be the sign prescribed at zero by a second mark at $z$. We claim $\sigma_1=s$.
+
+* If $z=-d<0$, the available span forces $d<1$. Then $h_z=-s(d+2)$. The comparison with position one either exceeds the long-gap bound or saturates it with sign $s$, moving the prescription one step inward. Both are impossible.
+* If $0<z<1$, then $h_z=s(z+2)$, contradicting the bound $2-z$ in the comparison with position two.
+* A gap of one cannot prescribe a sign. For $z>1$ we have $h_z=sz$. If $\sigma_1=-s$, the increment from one to $z$ is $s(z+1)$. For $z\ge2$ this exceeds the long-gap bound in magnitude. For $1<z<2$ it forces $s$ at one by the short-gap rule, again contradicting minimality.
+
+Apply the same argument to $(k-x,h_k-h)$. Reversing both coordinates preserves the ordered increments, including the strict mass tests. The sign prescribed at the right is therefore $\sigma_k$. The two endpoint signs differ, whereas alternation over an odd number of steps makes $\sigma_1=\sigma_k$. This proves the improved upper bound. See `Gravity.Windows.Widths.Parity.odd_impossible` and `Gravity.Windows.Widths.parity_witness_size`.
+
+**Attainment.** Take $k=2\lfloor(D-1)/2\rfloor$, the largest even integer strictly below $A$. In particular $k\ge2$. Use the main chain $x_i=i$, $h_i=i\bmod 2$ for $0\le i\le k$. Insert two further marks at
+$$
+ z=1+\varepsilon,\qquad w=k-1-\varepsilon,\qquad
+ h_z=h_w=1+\varepsilon,\qquad
+ 0<\varepsilon<\min\left\{\tfrac14,\frac{1-\eta}{1+\eta}\right\}.
+$$
+The formal construction takes $\varepsilon=(1-\eta)/8$. Centre the positions by $X=L(x-k/2)$ and take $Y=L(x+\eta h)$. All positions are distinct and interior.
+
+Adjacent integers carry equality of signs. All other integer comparisons are strict. The pair $0,z$ forces the positive sign, and $w,k$ forces the negative sign. Each added mark has two other nearby integer comparisons. At distance $\varepsilon$ the absolute height difference is $\varepsilon$ and both masses are strictly admissible. At distance $1-\varepsilon$ it is $1+\varepsilon<3-\varepsilon$. The smaller mass is positive by the choice of $\varepsilon$, while the larger is
+$$
+ 1-\varepsilon+\eta(1+\varepsilon)=1+\eta-(1-\eta)\varepsilon<1+\eta .
+$$
+All remaining integer comparisons with an added mark have distance at least $2-\varepsilon>1+\varepsilon$. The added marks themselves have equal heights, so their comparison is strict even when $k=2$ and $w<z$.
+
+Both prescribed signs propagate along the entire chain. Deleting either added mark or either endpoint removes one prescription. Deleting an internal integer disconnects the two prescriptions. Hence every proper nonempty sublist is realisable. The full conflict has $k+3$ marks, which is $D+2$ for odd $D$ and $D+1$ for even $D$. This proves sharpness. See `Gravity.Windows.Widths.ParityLower.minimal` and `Gravity.Windows.Widths.ParityLower.lower`. As $\eta$ tends to one, the admissible range for $\varepsilon$ shrinks to zero.
 
 ## 8. Scope and prior results
 
@@ -426,5 +480,26 @@ The results combine the exact open and closed endpoints of the short-window rang
 | `Gravity.Windows.Widths.Chain.Scaled.minimal` | [Statement 55](../../theory/Gpt/RootMarkScaled.lean#L175) |
 | `Gravity.Windows.Widths.Chain.Scaled.lower` | [Statement 56](../../theory/Gpt/RootMarkScaled.lean#L204) |
 | `Gravity.Windows.Widths.least_witness_size` | [Statement 57](../../theory/Gpt/RootMarkSpan.lean#L25) |
+
+| `Gravity.Windows.Widths.ParityLower.with_z` | [Statement 58](../../theory/Gpt/RootParityPairs.lean#L78) |
+| `Gravity.Windows.Widths.ParityLower.with_w` | [Statement 59](../../theory/Gpt/RootParityPairs.lean#L103) |
+| `Gravity.Windows.Widths.ParityLower.z_w` | [Statement 60](../../theory/Gpt/RootParityPairs.lean#L129) |
+| `Gravity.Windows.Widths.ParityLower.separate` | [Statement 61](../../theory/Gpt/RootParityLowerLine.lean#L58) |
+| `Gravity.Windows.Widths.ParityLower.line_contacts` | [Statement 62](../../theory/Gpt/RootParityLowerLine.lean#L116) |
+| `Gravity.Windows.Widths.ParityLower.impossible` | [Statement 63](../../theory/Gpt/RootParityLowerLine.lean#L160) |
+| `Gravity.Windows.Widths.ParityLower.feasible` | [Statement 64](../../theory/Gpt/RootParityLower.lean#L56) |
+| `Gravity.Windows.Widths.ParityLower.possible_iff` | [Statement 65](../../theory/Gpt/RootParityLower.lean#L85) |
+| `Gravity.Windows.Widths.ParityLower.minimal` | [Statement 66](../../theory/Gpt/RootParityLower.lean#L108) |
+| `Gravity.Windows.Widths.ParityLower.lower` | [Statement 67](../../theory/Gpt/RootParityLower.lean#L136) |
+| `Gravity.Windows.Widths.Parity.odd_impossible` | [Statement 68](../../theory/Gpt/RootParityLocal.lean#L129) |
+| `Gravity.Windows.Widths.ParityUpper.consistent` | [Statement 69](../../theory/Gpt/RootParityUpper.lean#L172) |
+| `Gravity.Windows.Widths.ParityUpper.small_conflict` | [Statement 70](../../theory/Gpt/RootParityUpper.lean#L249) |
+| `Gravity.Windows.Widths.ParityUpper.shorter` | [Statement 71](../../theory/Gpt/RootParityUpper.lean#L290) |
+| `Gravity.Windows.Widths.even_witness_size` | [Statement 72](../../theory/Gpt/RootParityUpper.lean#L338) |
+| `Gravity.Windows.Widths.parity_witness_size` | [Statement 73](../../theory/Gpt/RootParityUpper.lean#L359) |
+| `Gravity.Windows.Widths.two_le_witness_size` | [Statement 74](../../theory/Gpt/RootParityEnds.lean#L54) |
+| `Gravity.Windows.Widths.endpoint_witness_size` | [Statement 75](../../theory/Gpt/RootParityEnds.lean#L80) |
+| `Gravity.Windows.Widths.exact_witness_size` | [Statement 76](../../theory/Gpt/RootParityExact.lean#L26) |
+| `Gravity.Windows.Widths.witness_size_iff` | [Statement 77](../../theory/Gpt/RootParityExact.lean#L45) |
 
 [Reproduction](../../theory/README.md) · [Scope and credits](../../STATUS.md) · [Project index](../../README.md)
