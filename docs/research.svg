@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="434" viewBox="0 0 840 434" role="img" aria-labelledby="tit desc">
+  <title id="tit">GRAIL · Research map</title><desc id="desc">1 topics  ·  15 unnamed points. Select to open the interactive three-dimensional view.</desc>
+  <defs><radialGradient id="bg" cy="50%" r="80%"><stop stop-color="#193e4d"/><stop offset="1" stop-color="#0b202e"/></radialGradient></defs>
+  <rect x="1" y="1" width="838" height="432" rx="24" fill="url(#bg)"/>
+  <text x="31" y="53" font-family="Segoe UI,Arial,sans-serif" font-size="39" font-weight="650" fill="#fff">Research map</text><text x="32" y="87" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="450" fill="#bcd5df">1 topics  ·  15 unnamed points</text>
+  <circle cx="783" cy="51" r="26" fill="#284c59"/><path d="M772 62l22-22m-20 0h20v20" fill="none" stroke="#dcfff4" stroke-width="3.5" stroke-linecap="round"/>
+<g opacity="0.69"><path d="M431.7 301.7L524.6 354.1" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M524.6 354.1l-4.5 -6.2l-3.2 5.6Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M510 329.9L434 301.5" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M434 301.5l5.4 5.5l2.3 -6Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M528.6 352.8L521.1 340.2" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M521.1 340.2l0.8 7.7l5.6 -3.3Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M430.6 222.4L426.2 289.3" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M426.2 289.3l3.7 -6.8l-6.4 -0.4Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M418.8 300L307.2 328.8" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M307.2 328.8l7.6 1.4l-1.6 -6.2Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M298.6 322.7L310.7 271.8" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M310.7 271.8l-4.8 6.1l6.3 1.5Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M418.9 296.2L321.4 265.7" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M321.4 265.7l5.7 5.2l1.9 -6.1Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M311.2 269.8L299 320.8" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M299 320.8l4.8 -6.1l-6.3 -1.5Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M319.3 260.4L422.8 218.8" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M422.8 218.8l-7.7 -0.4l2.4 6Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M426.1 291.3L430.5 224.4" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M430.5 224.4l-3.7 6.8l6.4 0.4Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M303.3 325.7L346.8 288.5" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M346.8 288.5l-7.4 2.1l4.2 4.9Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M418.7 296.9L360.7 284.9" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M360.7 284.9l6.2 4.6l1.3 -6.3Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M319 266.2L345.8 279.7" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M345.8 279.7l-4.8 -6l-2.9 5.7Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M511.2 328L431.7 262.8" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M431.7 262.8l3.4 6.9l4.1 -5Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M424.9 264.1L425.4 289.3" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M425.4 289.3l3.1 -7.1l-6.4 0.1Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M305.8 263.4L171.4 272" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M171.4 272l7.2 2.8l-0.4 -6.4Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M425.8 250.2L429.7 224.3" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M429.7 224.3l-4.2 6.4l6.4 1Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M434.7 209.4L472.3 146.5" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M472.3 146.5l-6.4 4.4l5.5 3.3Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M319.8 262.6L415.7 257.6" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M415.7 257.6l-7.2 -2.8l0.3 6.4Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M417.9 255.5L297.5 227.4" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M297.5 227.4l6.1 4.7l1.5 -6.3Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M308.9 257.2L293.3 233.4" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M293.3 233.4l1.2 7.6l5.4 -3.5Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M431.1 254.2L493.5 226.1" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M493.5 226.1l-7.7 -0.1l2.6 5.9Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M509.9 218.8L605.9 177.2" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M605.9 177.2l-7.7 -0.2l2.6 5.9Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M149.9 276L61.4 306.1" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M61.4 306.1l7.7 0.8l-2.1 -6.1Z" fill="#93b7c8"/></g>
+<g opacity="0.69"><path d="M624.5 169.9L767.6 121.8" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="8 5 2 5"/><path d="M767.6 121.8l-7.7 -0.8l2.1 6.1Z" fill="#93b7c8"/></g>
+<g opacity="1"><path d="M159.8 282.8L162.1 333.3" stroke="#ffedcd" stroke-width="3.8" stroke-dasharray="8 5 2 5"/><path d="M162.1 333.3l4.2 -10.2l-9.2 0.4Z" fill="#ffedcd"/></g>
+<g opacity="1"><path d="M287.6 332.6L176.6 345.7" stroke="#ffedcd" stroke-width="3.8" stroke-dasharray="8 5 2 5"/><path d="M176.6 345.7l10.5 3.4l-1.1 -9.1Z" fill="#ffedcd"/></g>
+<g opacity="1"><path d="M151.3 343.5L61.4 313.1" stroke="#98e2fb" stroke-width="3.8" stroke-dasharray="8 5 2 5"/><path d="M61.4 313.1l8 7.6l2.9 -8.7Z" fill="#98e2fb"/></g>
+<circle cx="425.6" cy="298.3" r="7" fill="#ffbd5b"/>
+<circle cx="531.6" cy="358" r="6" fill="#f5a296"/>
+<circle cx="296.5" cy="331.5" r="9" fill="#ffbd5b"/>
+<circle cx="312.8" cy="263" r="7" fill="#f5a296"/>
+<circle cx="352.9" cy="283.3" r="6" fill="#f5a296"/>
+<circle cx="159.4" cy="272.8" r="10" fill="#f5a296"/>
+<circle cx="51" cy="309.6" r="9" fill="#ffbd5b"/>
+<circle cx="431.1" cy="215.4" r="7" fill="#ffbd5b"/>
+<circle cx="476.4" cy="139.6" r="6" fill="#f5a296"/>
+<circle cx="424.7" cy="257.1" r="7" fill="#ffbd5b"/>
+<circle cx="287.8" cy="225.1" r="8" fill="#ffbd5b"/>
+<circle cx="502.6" cy="222" r="8" fill="#ffbd5b"/>
+<circle cx="616" cy="172.8" r="9" fill="#ffbd5b"/>
+<circle cx="779" cy="118" r="10" fill="#f5a296"/>
+<circle cx="516.6" cy="332.4" r="7" fill="#e4aeff"/>
+<circle cx="162.7" cy="347.3" r="18" fill="#082132" stroke="white" stroke-width="3"/>
+<circle cx="162.7" cy="347.3" r="12" fill="#54dfbc"/>
+<text x="379" y="53" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="550" fill="#93ecda">Unlabelled causal order</text>
+<path d="M31 382H809" stroke="#3b5967"/><text x="31" y="416" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="500" fill="#e1f4ef">● GPT</text>
+   <rect x="414" y="400" width="15" height="15" rx="3" fill="#54dfbc"/><text x="440" y="416" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="500" fill="#d3e2e8">Published</text>
+   <rect x="610" y="400" width="15" height="15" rx="3" fill="#f5a296"/><text x="636" y="416" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="500" fill="#d3e2e8">Unreleased</text></svg>
