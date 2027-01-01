@@ -2,7 +2,7 @@
 
 Use this directory as its own Lean project. The compact reconstruction proof in [lean](../lean) has a separate entry point. Both projects pin Lean 4.37.1 and the same Mathlib snapshot. The projects are checked separately.
 
-The manuscript appendices index 434 distinct declarations across 560 project modules. These include supporting definitions and intermediate results. They are not 434 independent research results. [Gpt.lean](Gpt.lean) imports the 17 maximal modules. [Statements.lean](Statements.lean) checks every listed name and prints its axioms.
+The manuscript appendices index 440 distinct declarations across 563 project modules. These include supporting definitions and intermediate results. They are not 440 independent research results. [Gpt.lean](Gpt.lean) imports the 17 maximal modules. [Statements.lean](Statements.lean) checks every listed name and prints its axioms.
 
 ## Rebuild
 
@@ -15,8 +15,8 @@ lake build Gpt
 lake env lean -DwarningAsError=true Statements.lean
 ```
 
-The internal audit used source-matched, independently compiled objects and a combined kernel replay. It also checked the entry modules directly with the pinned compiler. These instructions describe a fresh build for the reader. Our audit reused dependencies and did not time a cold Lake build. File hashes cover source inputs, not machine-specific build products.
+The internal audit used source-matched, independently compiled objects and a combined kernel replay for the original 560 modules. The fixed-span extension was checked against the shear paper’s dependency closure in a separate replay. It also checked the entry modules directly with the pinned compiler. These instructions describe a fresh build for the reader. Our audit reused dependencies and did not time a cold Lake build. File hashes cover source inputs, not machine-specific build products.
 
 ## Interpretation
 
-Inspect the hypotheses in each statement. A proof checks the declared mathematical model. Its connection to observational data, prior work and physical interpretation needs separate judgement. In particular, classical stress tensors satisfying sampling bounds need not come from a quantum state. The fixed-span witness bound in the shear paper is a paper deduction from the formal criterion. See [scope and credits](../STATUS.md) for limitations by paper.
+Inspect the hypotheses in each statement. A proof checks the declared mathematical model. Its connection to observational data, prior work and physical interpretation needs separate judgement. In particular, classical stress tensors satisfying sampling bounds need not come from a quantum state. The fixed-span bounds use the full long-window schedule and interior marks. See [scope and credits](../STATUS.md) for limitations by paper.

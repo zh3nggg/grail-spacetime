@@ -392,6 +392,19 @@ import Gpt
 #check Gravity.Windows.Widths.Chain.minimal
 #print axioms Gravity.Windows.Widths.Chain.minimal
 
+#check Gravity.Windows.Widths.bounded_iff
+#print axioms Gravity.Windows.Widths.bounded_iff
+#check Gravity.Windows.Widths.obstruction_bound
+#print axioms Gravity.Windows.Widths.obstruction_bound
+#check Gravity.Windows.Widths.Chain.Scaled.possible_iff
+#print axioms Gravity.Windows.Widths.Chain.Scaled.possible_iff
+#check Gravity.Windows.Widths.Chain.Scaled.minimal
+#print axioms Gravity.Windows.Widths.Chain.Scaled.minimal
+#check Gravity.Windows.Widths.Chain.Scaled.lower
+#print axioms Gravity.Windows.Widths.Chain.Scaled.lower
+#check Gravity.Windows.Widths.least_witness_size
+#print axioms Gravity.Windows.Widths.least_witness_size
+
 /- shells -/
 #check Gravity.Flash.Pulse.Far.classification
 #print axioms Gravity.Flash.Pulse.Far.classification

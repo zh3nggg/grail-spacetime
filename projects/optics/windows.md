@@ -310,11 +310,11 @@ $$
 
 Each pair can be realised by a smooth vacuum model on the specified interval. The first spacing $2/5$ carries mass $16/25$, exactly the upper linear bound. The second spacing $2/5$ carries mass $4/25$, exactly the lower linear bound. The middle point would need both $11/10$ and $9/10$ as its slope. Thus no common beam realises the list. See `Gravity.Windows.Widths.Triple.pairwise_incomplete`.
 
-**Theorem 5 (no uniform finite test size).** For every even $N\ge2$ there is an inconsistent list of $N+1$ marks such that deleting any one mark restores exact realisability. The examples have $L=1$, $\eta=1/10$, $R=N+3$, $\alpha=R^{-2}$. The observation span therefore grows with the list. For fixed $R/L$ a finite bound follows directly from Theorem 4, as shown below. We do not determine the sharp constant.
+**Theorem 5 (no uniform finite test size).** For every even $N\ge2$ there is an inconsistent list of $N+1$ marks such that deleting any one mark restores exact realisability. The examples have $L=1$, $\eta=1/10$, $R=N+3$, $\alpha=R^{-2}$. The observation span therefore grows with the list. For fixed $R/L$ a finite bound follows directly from Theorem 4, as shown below. The quantitative bound below does not settle the optimal additive term.
 
-**Corollary (paper proof, fixed span).** Under the hypotheses of Theorem 4 every inconsistent list contains an inconsistent sublist of size at most $\lceil 2R/L\rceil+2$.
+**Corollary (fixed span).** Under the hypotheses of Theorem 4 every inconsistent list contains an inconsistent sublist of size at most $\lceil 2R/L\rceil+2$.
 
-First check each pair. A conflicting duplicate, failed inequality or prescription of a forbidden slope gives a witness of size at most two. Merge identical duplicates. Connect marks at distance exactly $L$ when equality in the table requires equal labels. All other active constraints prescribe a specific label at their endpoints. If every connected component has at most one prescribed value, assigning it throughout the component and choosing any available label for each free component solves the problem. Otherwise connect two conflicting prescriptions by a simple path, possibly a single vertex. Its positions lie in one translate of $L\mathbb Z$ inside $(-R,R)$, hence there are at most $\lceil 2R/L\rceil$ vertices. Add the other endpoint of each prescribing pair. These marks retain both prescriptions and the entire equality path, proving inconsistency. This deduction uses the formal criterion. The bound itself is not separately formalised.
+First check each pair. A conflicting duplicate, failed inequality or prescription of a forbidden slope gives a witness of size at most two. Merge identical duplicates. Connect marks at distance exactly $L$ when equality in the table requires equal labels. All other active constraints prescribe a specific label at their endpoints. If every connected component has at most one prescribed value, assigning it throughout the component and choosing any available label for each free component solves the problem. Otherwise connect two conflicting prescriptions by a simple path, possibly a single vertex. Its positions lie in one translate of $L\mathbb Z$ inside $(-R,R)$, hence there are at most $\lceil 2R/L\rceil$ vertices. Add the other endpoint of each prescribing pair. These marks retain both prescriptions and the entire equality path, proving inconsistency. The formal proof groups all marks in the same lattice translate. It selects the lower slope at a mark if one additional position can force that choice on the group. A second additional position rules out conflicting requirements. See `Gravity.Windows.Widths.bounded_iff` and `Gravity.Windows.Widths.obstruction_bound`.
 
 Take
 
@@ -333,9 +333,24 @@ Remove index $k$. Give all surviving indices to its left the high label and all 
 
 In the language of finite consistency tests this family has no uniform finite Helly number. Every one of these inconsistent lists is in the closure from Theorem 3. No short spacing is needed to produce the obstruction.
 
-**Growth at fixed tolerance (paper deduction).** Put $A=2R/L$ and fix $\eta=1/10$. For every even $N\ge2$ satisfying $N+2<A$, replace $X_i$ in the chain above by $L(X_i-(N+2)/2)$ and $Y_i$ by $LY_i$. All marks lie in the open interval. Every difference scales by $L$, preserving the equalities, strict inequalities and labels in Theorem 4. Under the same admissibility assumptions on the model this gives a minimal conflict of size $N+1$. Taking the largest such even $N$ for large $A$ and combining with the upper bound gives $A+O(1)$ for the worst minimal witness size.
+**Theorem 6 (least witness size).** Let $A=2R/L>4$ and $D=\lceil A\rceil$. Fix any $0<\eta<1$ and $\alpha>0$ with $(1+\eta)\alpha R^2<2$. Let $H$ be the least integer such that every inconsistent finite nonempty list of interior marks contains an inconsistent nonempty sublist of size at most $H$. Then
+$$
+ D-3\le H\le D+2.
+$$
+This is uniform in the tolerance and reference intensity in the indicated ranges. See `Gravity.Windows.Widths.least_witness_size`.
+
+For the lower bound take any even $N\ge2$ with $N+2<A$. Starting from the chain above, use
+$$
+ \widetilde X_i=L(X_i-(N+2)/2),\qquad
+ \widetilde Y_i=L(X_i+\eta\delta_i).
+$$
+All positions are interior. For any positive gap $t=X_i-X_j$ we have $t\ge1$. The two long-window inequalities reduce to $-t\le\delta_i-\delta_j\le t$ after cancellation of the strictly positive factor $L\eta$. The equality tests are unchanged, since the critical spacing is exactly $t=1$ and both slope choices are positive. Thus the same obstruction and the same assignments after deleting a mark work at every such tolerance. The Lean proof also covers resampling with duplicate marks. See `Gravity.Windows.Widths.Chain.Scaled.possible_iff` and `Gravity.Windows.Widths.Chain.Scaled.minimal`.
+
+Choose $N=2\lfloor(D-3)/2\rfloor$. Then $N+2\le D-1<A$ and $N+1\ge D-3$. The resulting list is inconsistent but every smaller sublist is realisable. Together with the finite upper bound this proves the claim. See `Gravity.Windows.Widths.Chain.Scaled.lower`.
 
 ## 8. Scope and prior results
+
+For a related notion of finiteness see [Fefferman and Shvartsman, Theorem 1.1](https://arxiv.org/pdf/1708.00811#page=3). Their local hypotheses on compact convex values yield a Lipschitz selection with a dimension-dependent seminorm bound. The present test keeps every numerical bound unchanged, including equality cases, and asks for a realising smooth vacuum beam.
 
 The motivating observation is the appearance of **moving averages of squared shear** in the vacuum approximation of an Einstein–Vlasov background. The cited result concerns a sequence with wavelength parameter $h$, windows of length $h^{1-\delta}$ for sufficiently small fixed $\delta>0$, and regularity and margin hypotheses on the ray family and displacement maps. Its limiting observable includes the background Ricci contraction. Here (2) is an explicit hypothesis at all allowed translations, with a constant reference intensity. The examples do not furnish a high-frequency approximation of a specified background, and the window estimates supply no new convergence scale for that approximation theorem. [OpenAI, *Vacuum gravitational collapse III*, Focusing by vacuum waves](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-III-Vacuum-waves-and-the-focusing-of-light-December-30-2026/build/main.tex#L153-L185)
 
@@ -404,5 +419,12 @@ The results combine the exact open and closed endpoints of the short-window rang
 | `Gravity.Windows.Widths.Chain.remote` | [Statement 49](../../theory/Gpt/RootMarkChain.lean#L68) |
 | `Gravity.Windows.Widths.Chain.possible_iff` | [Statement 50](../../theory/Gpt/RootMarkHelly.lean#L42) |
 | `Gravity.Windows.Widths.Chain.minimal` | [Statement 51](../../theory/Gpt/RootMarkHelly.lean#L57) |
+
+| `Gravity.Windows.Widths.bounded_iff` | [Statement 52](../../theory/Gpt/RootMarkBound.lean#L212) |
+| `Gravity.Windows.Widths.obstruction_bound` | [Statement 53](../../theory/Gpt/RootMarkBound.lean#L231) |
+| `Gravity.Windows.Widths.Chain.Scaled.possible_iff` | [Statement 54](../../theory/Gpt/RootMarkScaled.lean#L148) |
+| `Gravity.Windows.Widths.Chain.Scaled.minimal` | [Statement 55](../../theory/Gpt/RootMarkScaled.lean#L175) |
+| `Gravity.Windows.Widths.Chain.Scaled.lower` | [Statement 56](../../theory/Gpt/RootMarkScaled.lean#L204) |
+| `Gravity.Windows.Widths.least_witness_size` | [Statement 57](../../theory/Gpt/RootMarkSpan.lean#L25) |
 
 [Reproduction](../../theory/README.md) · [Scope and credits](../../STATUS.md) · [Project index](../../README.md)
