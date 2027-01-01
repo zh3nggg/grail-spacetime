@@ -121,6 +121,19 @@
       "extras": [
         "Gpt.GravityAuditOriginObserved"
       ]
+    },
+    {
+      "id": "pairs",
+      "label": "Affine origins II",
+      "note": "Which origins can yield a zero lower limit alongside a prescribed positive set? When can the negative readings stay uniformly away from zero?",
+      "file": "Gpt.GravityOriginPairTheorem",
+      "lean": "theory/Gpt/GravityOriginPairTheorem.lean:126",
+      "ref": "projects/optics/pairs.md:1",
+      "grade": "L",
+      "extras": [
+        "Gpt.GravityOriginPairObserved",
+        "Gpt.GravityPairMargin"
+      ]
     }
   ],
   "edges": [
@@ -207,6 +220,13 @@
       "method",
       "Translate both ends of each sampling interval and track the exceptional origins.",
       "projects/optics/origins.md:1"
+    ],
+    [
+      "origins",
+      "pairs",
+      "proof",
+      "The exceptional cover controls the nonnegative set. Shared witnesses synchronise the selectors for the two signs.",
+      "projects/optics/pairs.md:1"
     ]
   ]
 }

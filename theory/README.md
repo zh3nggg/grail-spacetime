@@ -1,8 +1,8 @@
-# Reproducing the nine companion papers
+# Reproducing the ten companion papers
 
 Use this directory as its own Lean project. The compact reconstruction proof in [lean](../lean) has a separate entry point. Both projects pin Lean 4.37.1 and the same Mathlib snapshot. The projects are checked separately.
 
-The manuscript appendices index 544 distinct declarations across 586 project modules. These include supporting definitions and intermediate results. They are not 544 independent research results. [Gpt.lean](Gpt.lean) imports the 17 maximal modules. [Statements.lean](Statements.lean) checks every listed name and prints its axioms.
+The manuscript appendices index 605 distinct declarations across 597 project modules. These include supporting definitions and intermediate results. They are not 605 independent research results. [Gpt.lean](Gpt.lean) imports the 18 maximal modules. [Statements.lean](Statements.lean) checks every listed name and prints its axioms.
 
 ## Rebuild
 
@@ -15,7 +15,7 @@ lake build Gpt
 lake env lean -DwarningAsError=true Statements.lean
 ```
 
-The internal audit used source-matched, independently compiled objects and a combined kernel replay for the original 560 modules. The fixed-span extensions were checked by replaying the shear paper’s dependency closure, most recently 119 modules with 77 named checks for the exact witness result. The affine origins paper adds a replay of 152 modules and 84 named checks, reusing source-matched compiled objects. The audit also checked the entry modules directly with the pinned compiler. These instructions describe a fresh build for the reader. Our audit reused dependencies and did not time a cold Lake build. File hashes cover source inputs, not machine-specific build products.
+The internal audit used source-matched, independently compiled objects and a combined kernel replay for the original 560 modules. The fixed-span extensions were checked by replaying the shear paper’s dependency closure, most recently 119 modules with 77 named checks for the exact witness result. The affine origins paper adds a replay of 152 modules and 84 named checks, reusing source-matched compiled objects. For Part II we independently compiled 11 additional modules and replayed the combined 163 modules with 145 named checks. The audit also checked the entry modules directly with the pinned compiler. These instructions describe a fresh build for the reader. Our audit reused dependencies and did not time a cold Lake build. File hashes cover source inputs, not machine-specific build products.
 
 ## Interpretation
 

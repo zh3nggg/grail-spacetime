@@ -1107,3 +1107,127 @@ import Gpt
 #print axioms Gravity.Plane.Brinkmann.ray_facts
 #check Gravity.Plane.full_range_iff
 #print axioms Gravity.Plane.full_range_iff
+
+/- joint classification -/
+#check Gravity.Origin.blend
+#print axioms Gravity.Origin.blend
+#check Gravity.Origin.Blend.weight
+#print axioms Gravity.Origin.Blend.weight
+#check Gravity.Origin.Blend.weight_pos
+#print axioms Gravity.Origin.Blend.weight_pos
+#check Gravity.Origin.Blend.weight_step
+#print axioms Gravity.Origin.Blend.weight_step
+#check Gravity.Origin.Blend.error
+#print axioms Gravity.Origin.Blend.error
+#check Gravity.Origin.Blend.error_smooth
+#print axioms Gravity.Origin.Blend.error_smooth
+#check Gravity.Origin.Blend.error_bounds
+#print axioms Gravity.Origin.Blend.error_bounds
+#check Gravity.Origin.Blend.inactive
+#print axioms Gravity.Origin.Blend.inactive
+#check Gravity.Origin.Blend.hit
+#print axioms Gravity.Origin.Blend.hit
+#check Gravity.Origin.Blend.miss
+#print axioms Gravity.Origin.Blend.miss
+#check Gravity.Origin.Blend.loss
+#print axioms Gravity.Origin.Blend.loss
+#check Gravity.Origin.Blend.keep
+#print axioms Gravity.Origin.Blend.keep
+#check Gravity.Origin.Blend.F
+#print axioms Gravity.Origin.Blend.F
+#check Gravity.Origin.Blend.Q
+#print axioms Gravity.Origin.Blend.Q
+#check Gravity.Origin.Blend.stable
+#print axioms Gravity.Origin.Blend.stable
+#check Gravity.Origin.Blend.F_smooth
+#print axioms Gravity.Origin.Blend.F_smooth
+#check Gravity.Origin.Blend.Q_smooth
+#print axioms Gravity.Origin.Blend.Q_smooth
+#check Gravity.Origin.Blend.loss_zero
+#print axioms Gravity.Origin.Blend.loss_zero
+#check Gravity.Origin.Blend.tail
+#print axioms Gravity.Origin.Blend.tail
+#check Gravity.Origin.Blend.F_bounds
+#print axioms Gravity.Origin.Blend.F_bounds
+#check Gravity.Origin.Blend.Q_bounds
+#print axioms Gravity.Origin.Blend.Q_bounds
+#check Gravity.Origin.Blend.both_full
+#print axioms Gravity.Origin.Blend.both_full
+#check Gravity.Origin.Blend.both_miss
+#print axioms Gravity.Origin.Blend.both_miss
+#check Gravity.Origin.Blend.F_tendsto
+#print axioms Gravity.Origin.Blend.F_tendsto
+#check Gravity.Plane.axis_trace_cut
+#print axioms Gravity.Plane.axis_trace_cut
+#check Gravity.Plane.Brinkmann.source_of_negative_cut
+#print axioms Gravity.Plane.Brinkmann.source_of_negative_cut
+#check Gravity.Plane.observed_origin_pair_iff
+#print axioms Gravity.Plane.observed_origin_pair_iff
+#check Gravity.Plane.paired_wave
+#print axioms Gravity.Plane.paired_wave
+#check Gravity.Origin.gate_of_gauge
+#print axioms Gravity.Origin.gate_of_gauge
+#check Gravity.Origin.prepend
+#print axioms Gravity.Origin.prepend
+#check Gravity.Origin.Gauge.prepend_gauge
+#print axioms Gravity.Origin.Gauge.prepend_gauge
+#check Gravity.Origin.prepend_cover
+#print axioms Gravity.Origin.prepend_cover
+#check Gravity.Origin.Gauge.prefix_hit
+#print axioms Gravity.Origin.Gauge.prefix_hit
+#check Gravity.Origin.synchronized_gates
+#print axioms Gravity.Origin.synchronized_gates
+#check Gravity.Parallel.OriginTable
+#print axioms Gravity.Parallel.OriginTable
+#check Gravity.Parallel.OriginTable.loci
+#print axioms Gravity.Parallel.OriginTable.loci
+#check Gravity.Origin.PairSelector.table
+#print axioms Gravity.Origin.PairSelector.table
+#check Gravity.SmallOrigins.has_cover
+#print axioms Gravity.SmallOrigins.has_cover
+#check Gravity.Origin.gate_of_fsigma
+#print axioms Gravity.Origin.gate_of_fsigma
+#check Gravity.Origin.pair_selector
+#print axioms Gravity.Origin.pair_selector
+#check Gravity.Parallel.paired_profiles_with_cut
+#print axioms Gravity.Parallel.paired_profiles_with_cut
+#check Gravity.Parallel.paired_profiles
+#print axioms Gravity.Parallel.paired_profiles
+#check Gravity.Parallel.PairedOrigins
+#print axioms Gravity.Parallel.PairedOrigins
+#check Gravity.Parallel.origin_pair_classification
+#print axioms Gravity.Parallel.origin_pair_classification
+#check Gravity.Origin.schedule_liminf
+#print axioms Gravity.Origin.schedule_liminf
+#check Gravity.Origin.compensate
+#print axioms Gravity.Origin.compensate
+#check Gravity.Origin.compensation_cut
+#print axioms Gravity.Origin.compensation_cut
+#check Gravity.IsFσ.inter
+#print axioms Gravity.IsFσ.inter
+#check Gravity.IsFσ.null_of_small
+#print axioms Gravity.IsFσ.null_of_small
+#check Gravity.Parallel.near_misses
+#print axioms Gravity.Parallel.near_misses
+#check Gravity.Parallel.MarginOrigins
+#print axioms Gravity.Parallel.MarginOrigins
+#check Gravity.Parallel.margin_classification
+#print axioms Gravity.Parallel.margin_classification
+#check Gravity.IsFσ
+#print axioms Gravity.IsFσ
+#check Gravity.PairClass
+#print axioms Gravity.PairClass
+#check Gravity.Parallel.level_origins
+#print axioms Gravity.Parallel.level_origins
+#check Gravity.Parallel.level_origins_closed
+#print axioms Gravity.Parallel.level_origins_closed
+#check Gravity.Parallel.level_origins_eq
+#print axioms Gravity.Parallel.level_origins_eq
+#check Gravity.Parallel.strict_level_fsigma
+#print axioms Gravity.Parallel.strict_level_fsigma
+#check Gravity.Parallel.weak_level_fsigmadelta
+#print axioms Gravity.Parallel.weak_level_fsigmadelta
+#check Gravity.Parallel.weak_margin_fsigma
+#print axioms Gravity.Parallel.weak_margin_fsigma
+#check Gravity.Parallel.pair_necessary
+#print axioms Gravity.Parallel.pair_necessary
