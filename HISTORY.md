@@ -1,5 +1,11 @@
 # Publication record
 
+## v0.2.1 · Witness size for shear observations
+
+[Section 7](https://github.com/zh3nggg/grail-spacetime/blob/bfa1780c1cdd9c0fa3955d65992bee85450d2d55/projects/optics/windows.md#7-minimal-conflicts-of-unbounded-size) · [Lean theorem](https://github.com/zh3nggg/grail-spacetime/blob/bfa1780c1cdd9c0fa3955d65992bee85450d2d55/theory/Gpt/RootMarkSpan.lean)
+
+The fixed-span bounds are now formalised. The lower construction works at every tolerance strictly between zero and one under the hypotheses of Theorem 6.
+
 ## v0.2.0 · Eight companion papers
 
 [Research revision](https://github.com/zh3nggg/grail-spacetime/commit/61a4ff1e5a16eec21c9e6a34cba51a8d5f85046b) · [Papers](projects) · [Lean sources](theory) · [Scope](STATUS.md)
