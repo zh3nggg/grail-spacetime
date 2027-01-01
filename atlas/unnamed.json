@@ -35,6 +35,18 @@
       "gpt",
       "candidate",
       null
+    ],
+    [
+      "R17",
+      "claude",
+      "working",
+      null
+    ],
+    [
+      "R18",
+      "claude",
+      "review",
+      null
     ]
   ],
   "connections": [
@@ -101,6 +113,18 @@
     [
       "decay",
       "R15"
+    ],
+    [
+      "windows",
+      "R17"
+    ],
+    [
+      "sampling",
+      "R18"
+    ],
+    [
+      "R17",
+      "R18"
     ]
   ],
   "units": [
