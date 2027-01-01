@@ -1,0 +1,8 @@
+{
+  "name": "GRAIL",
+  "slug": "grail-spacetime",
+  "field": "Geometry, observation and energy",
+  "start": "order",
+  "namespace": "Grail",
+  "firstFile": "Grail.Order.Rigidity"
+}

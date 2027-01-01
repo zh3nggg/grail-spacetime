@@ -1,0 +1,15 @@
+{
+  "topics": [
+    {
+      "id": "order",
+      "label": "Unlabelled causal order",
+      "note": "Which complete sheets determine the metric? A standard transverse array recovers the dimension and fixes a unique extension of the observed order map.",
+      "file": "Grail.Order.Rigidity",
+      "lean": "lean/Grail/Order/Rigidity.lean:557",
+      "ref": "projects/plane-waves/order.md:1",
+      "grade": "L",
+      "extras": []
+    }
+  ],
+  "edges": []
+}

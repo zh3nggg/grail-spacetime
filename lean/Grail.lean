@@ -1,0 +1,1 @@
+import Grail.Order.Rigidity

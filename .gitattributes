@@ -1,0 +1,3 @@
+* text=auto eol=lf
+lean/lakefile.toml -text
+lean/lake-manifest.json -text

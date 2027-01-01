@@ -1,0 +1,9 @@
+lean/.lake/
+*.olean
+*.ilean
+*.olean.*
+*.trace
+.DS_Store
+Thumbs.db
+**/.lake/
+atlas/preview/
