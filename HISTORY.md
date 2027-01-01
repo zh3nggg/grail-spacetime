@@ -1,5 +1,11 @@
 # Publication record
 
+## v0.2.0 · Eight companion papers
+
+[Research revision](https://github.com/zh3nggg/grail-spacetime/commit/61a4ff1e5a16eec21c9e6a34cba51a8d5f85046b) · [Papers](projects) · [Lean sources](theory) · [Scope](STATUS.md)
+
+This edition adds array identification, endpoint sampling, spectral ranks, shear windows, boost limits, tapering tubes, shell recovery and moment thresholds. The fixed-span witness bounds in the shear paper are written deductions.
+
 ## v0.1.0 · Can three sheets determine a plane wave?
 
 [Research revision](https://github.com/zh3nggg/grail-spacetime/commit/23172018b6f9bff02620917c7fffd69eec191733) · [Paper](projects/plane-waves/order.md) · [Lean sources](lean) · [Verification](VERIFICATION.md)
