@@ -28,6 +28,7 @@ Our proof recovers the sample topology first. Short causal comparisons then iden
 
 * [Which endpoint samples force focusing?](projects/optics/sampling.md)
 * [Which sampled eigenvalues force conjugate points?](projects/optics/ranks.md)
+* [Which changes of affine origin can hide a negative spectrum?](projects/optics/origins.md)
 * [How much shear can a short window hide?](projects/optics/windows.md)
 
 ### Averaged energy
@@ -48,6 +49,7 @@ Our proof recovers the sample topology first. Short causal comparisons then iden
 | [Tapering tubes](projects/energy/tubes.md) | In a fixed Brinkmann chart the aperture admits a sharp two-point test for forcing focusing on the generic axis. For positive, even, nonincreasing widths the criterion is unbounded R²W(R). | L · [`classification`](theory/Gpt/GravityAuditTubeClassification.lean#L49) |
 | [Optical dissipation](projects/optics/sampling.md) | A two-sided covering test characterises when sampled trace integrals force focusing. | L · [`detects_iff`](theory/Gpt/GravityWitness.lean#L117) |
 | [Tidal eigenvalues](projects/optics/ranks.md) | A classification by spectral rank and six types of control determines when sampled data force conjugate points. | L · [`rank_dichotomy`](theory/Gpt/GravityAuditDichotomy.lean#L37) |
+| [Affine origins](projects/optics/origins.md) | Without conjugate points, the origins giving a strictly positive lower limit at a fixed spectral rank form exactly the class of Fσ null sets. One fixed schedule suffices for all constructions. The waves violate the null energy condition. | L · [`origin_classification`](theory/Gpt/GravityAuditOriginTheorem.lean#L60) · [`calibrated_wave`](theory/Gpt/GravityAuditOriginObserved.lean) |
 | [Timelike sampling](projects/energy/boosts.md) | Two sharp square-root thresholds govern transfer from timelike samples to null averages. | L · [`classification`](theory/Gpt/GrailQTheorem.lean#L94) |
 | [Short optical windows](projects/optics/windows.md) | Short-window shear and exact joint feasibility. Under [Theorem 7](projects/optics/windows.md#71-the-sharp-test-size), for A ≥ 3 minimum lengths and 0 < η < 1, the least witness size is the largest odd integer ≤ ⌈A⌉ + 2. At η = 0 or 1 it is two. | L · [`exact_iff`](theory/Gpt/RootMarkCriterion.lean#L78) · [`exact_witness_size`](theory/Gpt/RootParityExact.lean#L26) |
 | [Conserved shells](projects/energy/shells.md) | Sharp shell growth costs and recovery from six velocities, or five in the trace-free class. | L · [`classification`](theory/Gpt/GravityAuditPulseFar.lean#L266) |

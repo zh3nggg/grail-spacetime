@@ -10,13 +10,7 @@
       "R04",
       "gpt",
       "internal",
-      "M015"
-    ],
-    [
-      "R05",
-      "gpt",
-      "internal",
-      "M011"
+      null
     ],
     [
       "R06",
@@ -73,16 +67,8 @@
       "windows"
     ],
     [
-      "ranks",
-      "R05"
-    ],
-    [
-      "sampling",
-      "R05"
-    ],
-    [
       "R04",
-      "R05"
+      "origins"
     ],
     [
       "R16",
@@ -171,138 +157,6 @@
       [
         "Gpt.GravityWaveCurvature",
         "M040"
-      ]
-    ],
-    [
-      "M011",
-      "G05",
-      "gpt",
-      "internal",
-      [
-        "M005",
-        "M004",
-        "M009",
-        "Gpt.GravityAuditClassification",
-        "Gpt.GravityAffineDetection"
-      ]
-    ],
-    [
-      "M005",
-      "G05",
-      "gpt",
-      "internal",
-      [
-        "M014"
-      ]
-    ],
-    [
-      "M014",
-      "G05",
-      "gpt",
-      "internal",
-      [
-        "Gpt.GravityAuditBoxes"
-      ]
-    ],
-    [
-      "M004",
-      "G05",
-      "gpt",
-      "internal",
-      [
-        "M014",
-        "Gpt.GravityAuditFiniteLimit"
-      ]
-    ],
-    [
-      "M009",
-      "G05",
-      "gpt",
-      "internal",
-      [
-        "M014"
-      ]
-    ],
-    [
-      "M015",
-      "G04",
-      "gpt",
-      "internal",
-      [
-        "Gpt.GravityAuditPlaneRegular",
-        "Gpt.GravityPlaneProfile",
-        "Gpt.GravityAuditPlane"
-      ]
-    ],
-    [
-      "M012",
-      "G05",
-      "gpt",
-      "internal",
-      [
-        "M007",
-        "M006"
-      ]
-    ],
-    [
-      "M007",
-      "G05",
-      "gpt",
-      "internal",
-      [
-        "M003",
-        "M011",
-        "Gpt.GravityBand"
-      ]
-    ],
-    [
-      "M003",
-      "G05",
-      "gpt",
-      "internal",
-      [
-        "M014",
-        "Gpt.GravityPlateau"
-      ]
-    ],
-    [
-      "M006",
-      "G05",
-      "gpt",
-      "internal",
-      [
-        "M010",
-        "M008",
-        "Gpt.GravityOscillationRank"
-      ]
-    ],
-    [
-      "M010",
-      "G05",
-      "gpt",
-      "internal",
-      [
-        "M013",
-        "Gpt.GravityWitness"
-      ]
-    ],
-    [
-      "M013",
-      "G05",
-      "gpt",
-      "internal",
-      [
-        "M003"
-      ]
-    ],
-    [
-      "M008",
-      "G05",
-      "gpt",
-      "internal",
-      [
-        "Gpt.GravityLimit",
-        "Gpt.GravityAuditCofinal"
       ]
     ],
     [

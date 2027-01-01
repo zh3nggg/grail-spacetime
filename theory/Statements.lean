@@ -937,3 +937,173 @@ import Gpt
 #print axioms Gravity.QEI.Forward.visibility
 #check Gravity.QEI.Graded.visibility
 #print axioms Gravity.QEI.Graded.visibility
+
+/- origins -/
+#check Gravity.translated
+#print axioms Gravity.translated
+#check Gravity.SmallOrigins
+#print axioms Gravity.SmallOrigins
+#check Gravity.Captured
+#print axioms Gravity.Captured
+#check Gravity.translated_tail
+#print axioms Gravity.translated_tail
+#check Gravity.Cofinal.translated
+#print axioms Gravity.Cofinal.translated
+#check Gravity.SmallOrigins.mono
+#print axioms Gravity.SmallOrigins.mono
+#check Gravity.SmallOrigins.null
+#print axioms Gravity.SmallOrigins.null
+#check Gravity.Origin.slab_closed
+#print axioms Gravity.Origin.slab_closed
+#check Gravity.Origin.tail_volume
+#print axioms Gravity.Origin.tail_volume
+#check Gravity.Origin.reflected_volume
+#print axioms Gravity.Origin.reflected_volume
+#check Gravity.Origin.slab_null
+#print axioms Gravity.Origin.slab_null
+#check Gravity.captured_small
+#print axioms Gravity.captured_small
+#check Gravity.Origin.grid_cofinal
+#print axioms Gravity.Origin.grid_cofinal
+#check Gravity.Origin.row_closed
+#print axioms Gravity.Origin.row_closed
+#check Gravity.Origin.row_null
+#print axioms Gravity.Origin.row_null
+#check Gravity.Origin.rows_locallyFinite
+#print axioms Gravity.Origin.rows_locallyFinite
+#check Gravity.Origin.grid_capture
+#print axioms Gravity.Origin.grid_capture
+#check Gravity.smallOrigins_iff_capture
+#print axioms Gravity.smallOrigins_iff_capture
+#check Gravity.SmallOrigins.singular_of_ae
+#print axioms Gravity.SmallOrigins.singular_of_ae
+#check Gravity.singular_iff_ae_small
+#print axioms Gravity.singular_iff_ae_small
+#check Gravity.SmallOrigins.iUnion
+#print axioms Gravity.SmallOrigins.iUnion
+#check Gravity.small_no_hits
+#print axioms Gravity.small_no_hits
+#check Gravity.small_missing_cluster
+#print axioms Gravity.small_missing_cluster
+#check Gravity.small_unbracketed
+#print axioms Gravity.small_unbracketed
+#check Gravity.Parallel.fullSpectrum
+#print axioms Gravity.Parallel.fullSpectrum
+#check Gravity.Parallel.small_spectral_misses
+#print axioms Gravity.Parallel.small_spectral_misses
+#check Gravity.Parallel.small_false_signs
+#print axioms Gravity.Parallel.small_false_signs
+#check Gravity.Parallel.origin_obstruction
+#print axioms Gravity.Parallel.origin_obstruction
+#check Gravity.Parallel.OriginTest
+#print axioms Gravity.Parallel.OriginTest
+#check Gravity.Parallel.origin_test_iff
+#print axioms Gravity.Parallel.origin_test_iff
+#check Gravity.Parallel.OriginLawTest
+#print axioms Gravity.Parallel.OriginLawTest
+#check Gravity.Parallel.origin_law_iff
+#print axioms Gravity.Parallel.origin_law_iff
+#check Gravity.NullFsigma
+#print axioms Gravity.NullFsigma
+#check Gravity.Origin.gauge_exists
+#print axioms Gravity.Origin.gauge_exists
+#check Gravity.Origin.Gauge.clock_cont
+#print axioms Gravity.Origin.Gauge.clock_cont
+#check Gravity.Origin.Gauge.upper
+#print axioms Gravity.Origin.Gauge.upper
+#check Gravity.Origin.Gauge.step
+#print axioms Gravity.Origin.Gauge.step
+#check Gravity.Origin.Gauge.hit
+#print axioms Gravity.Origin.Gauge.hit
+#check Gravity.Origin.Gauge.escape
+#print axioms Gravity.Origin.Gauge.escape
+#check Gravity.Origin.Gauge.miss
+#print axioms Gravity.Origin.Gauge.miss
+#check Gravity.Origin.plus_closed
+#print axioms Gravity.Origin.plus_closed
+#check Gravity.Origin.plus_null
+#print axioms Gravity.Origin.plus_null
+#check Gravity.Origin.minus_closed
+#print axioms Gravity.Origin.minus_closed
+#check Gravity.Origin.plus_minus
+#print axioms Gravity.Origin.plus_minus
+#check Gravity.Origin.centers_separated
+#print axioms Gravity.Origin.centers_separated
+#check Gravity.Origin.center_strict
+#print axioms Gravity.Origin.center_strict
+#check Gravity.Origin.schedule_cofinal
+#print axioms Gravity.Origin.schedule_cofinal
+#check Gravity.Origin.window_null
+#print axioms Gravity.Origin.window_null
+#check Gravity.Origin.windows_closed
+#print axioms Gravity.Origin.windows_closed
+#check Gravity.Origin.windows_disjoint
+#print axioms Gravity.Origin.windows_disjoint
+#check Gravity.Origin.selective_plateau
+#print axioms Gravity.Origin.selective_plateau
+#check Gravity.Origin.calibrated
+#print axioms Gravity.Origin.calibrated
+#check Gravity.Origin.deficit_integrable
+#print axioms Gravity.Origin.deficit_integrable
+#check Gravity.Origin.gain_limit
+#print axioms Gravity.Origin.gain_limit
+#check Gravity.Origin.hit_limit
+#print axioms Gravity.Origin.hit_limit
+#check Gravity.Origin.miss_limit
+#print axioms Gravity.Origin.miss_limit
+#check Gravity.Origin.schedule_eventually
+#print axioms Gravity.Origin.schedule_eventually
+#check Gravity.Origin.schedule_frequently
+#print axioms Gravity.Origin.schedule_frequently
+#check Gravity.Origin.calibrated_limits
+#print axioms Gravity.Origin.calibrated_limits
+#check Gravity.Parallel.order_perturbation
+#print axioms Gravity.Parallel.order_perturbation
+#check Gravity.Parallel.closed_order_level
+#print axioms Gravity.Parallel.closed_order_level
+#check Gravity.Parallel.good_origins_closed
+#print axioms Gravity.Parallel.good_origins_closed
+#check Gravity.Parallel.positive_origins_eq
+#print axioms Gravity.Parallel.positive_origins_eq
+#check Gravity.Parallel.positive_origins_nullFsigma
+#print axioms Gravity.Parallel.positive_origins_nullFsigma
+#check Gravity.Parallel.IsotropicProfile
+#print axioms Gravity.Parallel.IsotropicProfile
+#check Gravity.Parallel.exact_origins
+#print axioms Gravity.Parallel.exact_origins
+#check Gravity.Parallel.PositiveOrigins
+#print axioms Gravity.Parallel.PositiveOrigins
+#check Gravity.Parallel.CalibratedOrigins
+#print axioms Gravity.Parallel.CalibratedOrigins
+#check Gravity.Parallel.calibrated_of_nullFsigma
+#print axioms Gravity.Parallel.calibrated_of_nullFsigma
+#check Gravity.Parallel.CalibratedOrigins.positive
+#print axioms Gravity.Parallel.CalibratedOrigins.positive
+#check Gravity.Parallel.PositiveOrigins.nullFsigma
+#print axioms Gravity.Parallel.PositiveOrigins.nullFsigma
+#check Gravity.Parallel.origin_classification
+#print axioms Gravity.Parallel.origin_classification
+#check Gravity.Plane.generator_lift_clean
+#print axioms Gravity.Plane.generator_lift_clean
+#check Gravity.Plane.screen_linear
+#print axioms Gravity.Plane.screen_linear
+#check Gravity.Plane.null_screen_perp
+#print axioms Gravity.Plane.null_screen_perp
+#check Gravity.Plane.null_screen_decompose
+#print axioms Gravity.Plane.null_screen_decompose
+#check Gravity.Plane.null_screen_kernel
+#print axioms Gravity.Plane.null_screen_kernel
+#check Gravity.Plane.null_screen_parallel
+#print axioms Gravity.Plane.null_screen_parallel
+#check Gravity.Plane.Brinkmann.all_null_screen
+#print axioms Gravity.Plane.Brinkmann.all_null_screen
+#check Gravity.Plane.observed_origins_iff
+#print axioms Gravity.Plane.observed_origins_iff
+#check Gravity.Plane.calibrated_wave
+#print axioms Gravity.Plane.calibrated_wave
+#check Gravity.Plane.Brinkmann.signed_source
+#print axioms Gravity.Plane.Brinkmann.signed_source
+#check Gravity.Plane.Brinkmann.ray_facts
+#print axioms Gravity.Plane.Brinkmann.ray_facts
+#check Gravity.Plane.full_range_iff
+#print axioms Gravity.Plane.full_range_iff

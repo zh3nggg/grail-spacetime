@@ -3,7 +3,7 @@ import Gpt.GravityPathFocus
 import Gpt.RootDyadic
 import Gpt.RootSpacing
 import Gpt.GravityAuditDichotomy
-import Gpt.GravityAuditPlane
+import Gpt.GravityAuditOriginObserved
 import Gpt.GrailQFinal
 import Gpt.RootWindowExample
 import Gpt.RootWindowPointOptimal

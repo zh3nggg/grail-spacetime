@@ -109,6 +109,18 @@
       "ref": "projects/energy/decay.md:1",
       "grade": "L",
       "extras": []
+    },
+    {
+      "id": "origins",
+      "label": "Affine origins",
+      "note": "How often can shifting the origin produce a strictly positive lower limit without conjugate points? Exactly the Fσ null sets are possible.",
+      "file": "Gpt.GravityAuditOriginTheorem",
+      "lean": "theory/Gpt/GravityAuditOriginTheorem.lean:60",
+      "ref": "projects/optics/origins.md:1",
+      "grade": "L",
+      "extras": [
+        "Gpt.GravityAuditOriginObserved"
+      ]
     }
   ],
   "edges": [
@@ -181,6 +193,20 @@
       "method",
       "Compare recovery from a complete order with identification from a structured family of measurements.",
       "projects/plane-waves/arrays.md:1"
+    ],
+    [
+      "ranks",
+      "origins",
+      "method",
+      "Apply the spectral test at a fixed rank and then realise all ranks at once.",
+      "projects/optics/origins.md:1"
+    ],
+    [
+      "sampling",
+      "origins",
+      "method",
+      "Translate both ends of each sampling interval and track the exceptional origins.",
+      "projects/optics/origins.md:1"
     ]
   ]
 }
