@@ -1,5 +1,11 @@
 # Publication record
 
+## v0.2.2 · The exact witness number
+
+[Section 7.1](https://github.com/zh3nggg/grail-spacetime/blob/122d06b2b13bfcf00ec11e7ee9bd376426932242/projects/optics/windows.md#71-the-sharp-test-size) · [Lean theorem](https://github.com/zh3nggg/grail-spacetime/blob/122d06b2b13bfcf00ec11e7ee9bd376426932242/theory/Gpt/RootParityExact.lean)
+
+Theorem 7 gives the sharp parity formula for all relative spans at least three, with a separate value at both endpoint tolerances. The earlier uniform bounds remain in Section 7.
+
 ## v0.2.1 · Witness size for shear observations
 
 [Section 7](https://github.com/zh3nggg/grail-spacetime/blob/bfa1780c1cdd9c0fa3955d65992bee85450d2d55/projects/optics/windows.md#7-minimal-conflicts-of-unbounded-size) · [Lean theorem](https://github.com/zh3nggg/grail-spacetime/blob/bfa1780c1cdd9c0fa3955d65992bee85450d2d55/theory/Gpt/RootMarkSpan.lean)
