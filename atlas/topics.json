@@ -9,7 +9,178 @@
       "ref": "projects/plane-waves/order.md:1",
       "grade": "L",
       "extras": []
+    },
+    {
+      "id": "tubes",
+      "label": "Tapering tubes",
+      "note": "How small can a neighbourhood of a light ray become before averaging ceases to control focusing?",
+      "file": "Gpt.GravityAuditTubeClassification",
+      "lean": "theory/Gpt/GravityAuditTubeClassification.lean:49",
+      "ref": "projects/energy/tubes.md:1",
+      "grade": "L",
+      "extras": []
+    },
+    {
+      "id": "sampling",
+      "label": "Optical dissipation",
+      "note": "Which endpoint choices force a global optical solution with nonnegative limiting readings to vanish?",
+      "file": "Gpt.GravityWitness",
+      "lean": "theory/Gpt/GravityWitness.lean:117",
+      "ref": "projects/optics/sampling.md:1",
+      "grade": "L",
+      "extras": [
+        "Gpt.GravityPathFocus",
+        "Gpt.RootDyadic",
+        "Gpt.RootSpacing",
+        "Gpt.RootEndpoint"
+      ]
+    },
+    {
+      "id": "ranks",
+      "label": "Tidal eigenvalues",
+      "note": "Which ranks of an integrated tidal matrix force focusing, and what remains invisible in the missing directions?",
+      "file": "Gpt.GravityAuditDichotomy",
+      "lean": "theory/Gpt/GravityAuditDichotomy.lean:37",
+      "ref": "projects/optics/ranks.md:1",
+      "grade": "L",
+      "extras": [
+        "Gpt.GravityAuditPlane",
+        "Gpt.RootSpacing"
+      ]
+    },
+    {
+      "id": "boosts",
+      "label": "Timelike sampling",
+      "note": "How much control on a family of timelike measurements transfers to a single null ray?",
+      "file": "Gpt.GrailQTheorem",
+      "lean": "theory/Gpt/GrailQTheorem.lean:94",
+      "ref": "projects/energy/boosts.md:1",
+      "grade": "L",
+      "extras": [
+        "Gpt.GrailQFinal"
+      ]
+    },
+    {
+      "id": "windows",
+      "label": "Short optical windows",
+      "note": "How accurately do short intervals measure shear, and how many marked observations can conflict at once?",
+      "file": "Gpt.RootMarkCriterion",
+      "lean": "theory/Gpt/RootMarkCriterion.lean:78",
+      "ref": "projects/optics/windows.md:1",
+      "grade": "L",
+      "extras": [
+        "Gpt.RootWindowExample",
+        "Gpt.RootWindowPointOptimal",
+        "Gpt.RootMarkHelly"
+      ]
+    },
+    {
+      "id": "shells",
+      "label": "Conserved shells",
+      "note": "Can every timelike observer record positive averaged energy while all null rays from an open set have negative averages?",
+      "file": "Gpt.GravityAuditPulseFar",
+      "lean": "theory/Gpt/GravityAuditPulseFar.lean:266",
+      "ref": "projects/energy/shells.md:1",
+      "grade": "L",
+      "extras": []
+    },
+    {
+      "id": "arrays",
+      "label": "Array design",
+      "note": "Which arrays, timing budgets and binary observations resolve a plane wave in the specified families?",
+      "file": "Gpt.GravityLaunchSeparation",
+      "lean": "theory/Gpt/GravityLaunchSeparation.lean:621",
+      "ref": "projects/plane-waves/arrays.md:1",
+      "grade": "L",
+      "extras": [
+        "Gpt.GravityLaunchTransfer",
+        "Gpt.GravityLaunchAperture",
+        "Gpt.GravityLaunchFeedback",
+        "Gpt.GravityAuditAdaptive",
+        "Gpt.GravityVisibility"
+      ]
+    },
+    {
+      "id": "decay",
+      "label": "Decay and moment thresholds",
+      "note": "How do support geometry and integrated absolute stress constrain the energy moments seen by timelike observers?",
+      "file": "Gpt.GrailQGradedTheorem",
+      "lean": "theory/Gpt/GrailQGradedTheorem.lean:32",
+      "ref": "projects/energy/decay.md:1",
+      "grade": "L",
+      "extras": []
     }
   ],
-  "edges": []
+  "edges": [
+    [
+      "windows",
+      "sampling",
+      "method",
+      "Compare local short observations with integrals cut off at distant endpoints.",
+      "projects/optics/sampling.md:1"
+    ],
+    [
+      "sampling",
+      "ranks",
+      "method",
+      "Endpoint selection also controls the direction-dependent matrix tests.",
+      "projects/optics/ranks.md:1"
+    ],
+    [
+      "sampling",
+      "windows",
+      "method",
+      "The optical dissipation identity underlies the window estimates.",
+      "projects/optics/windows.md:1"
+    ],
+    [
+      "boosts",
+      "sampling",
+      "idea",
+      "Which boundary information is preserved by a limit of timelike experiments?",
+      "projects/optics/sampling.md:1"
+    ],
+    [
+      "boosts",
+      "windows",
+      "method",
+      "Both estimates depend on how the measurement scale approaches its limit.",
+      "projects/optics/windows.md:1"
+    ],
+    [
+      "ranks",
+      "order",
+      "method",
+      "Tidal matrices enter through Jacobi propagation. Order recovery uses short segments where the propagator is invertible.",
+      "projects/plane-waves/order.md:1"
+    ],
+    [
+      "boosts",
+      "tubes",
+      "method",
+      "The tube problem adds shrinking spatial support to a timelike limiting argument.",
+      "projects/energy/tubes.md:1"
+    ],
+    [
+      "boosts",
+      "shells",
+      "idea",
+      "How far can null averages deviate from the timelike averages if pointwise control is removed?",
+      "projects/energy/shells.md:1"
+    ],
+    [
+      "shells",
+      "decay",
+      "idea",
+      "The shell examples motivate quantitative decay tests for a sign change on a patch of directions.",
+      "projects/energy/decay.md:1"
+    ],
+    [
+      "order",
+      "arrays",
+      "method",
+      "Compare recovery from a complete order with identification from a structured family of measurements.",
+      "projects/plane-waves/arrays.md:1"
+    ]
+  ]
 }

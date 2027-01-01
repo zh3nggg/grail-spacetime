@@ -22,6 +22,21 @@ For offline use, open [docs/index.html](docs/index.html) locally. Unnamed points
 
 Our proof recovers the sample topology first. Short causal comparisons then identify the transverse frame and the metric. Outside the flat case they fix a common phase coordinate up to a positive affine transformation. Arbitrarily distant focusing is allowed.
 
+* [How many emitters determine a plane wave?](projects/plane-waves/arrays.md)
+
+### Optical focusing
+
+* [Which endpoint samples force focusing?](projects/optics/sampling.md)
+* [Which sampled eigenvalues force conjugate points?](projects/optics/ranks.md)
+* [How much shear can a short window hide?](projects/optics/windows.md)
+
+### Averaged energy
+
+* [How fast may a tube around a light ray narrow?](projects/energy/tubes.md)
+* [What can timelike sampling tell us about one light ray?](projects/energy/boosts.md)
+* [What can timelike observers recover from a conserved shell?](projects/energy/shells.md)
+* [How many energy moments must vanish?](projects/energy/decay.md)
+
 ## Results at a glance
 
 | Question | Conclusion and essential assumptions | Proof |
@@ -30,15 +45,23 @@ Our proof recovers the sample topology first. Short causal comparisons then iden
 | Is the dimension visible? | With the standard array consisting of the origin and one unit vector on each transverse axis, any order isomorphism forces the same dimension. | L · [`OrderMatch.dimension`](lean/Grail/Order/Rigidity.lean#L224) |
 | Does the order determine the plane wave? | For the standard array in positive transverse dimension, each unlabelled order isomorphism extends uniquely to an isometry. The longitudinal coordinates may exchange only in the flat case. | L · [`unlabelled_classification`](lean/Grail/Order/Rigidity.lean#L557) |
 | Is the extension forced outside the sample? | For a given profile, the sampled past separates every pair of events if the transverse sites affinely span the transverse space. For the standard array this gives uniqueness among all functions preserving and reflecting comparisons from the sample. | L · [`past_separates`](lean/Grail/Order/Rigidity.lean#L490), [`unique_order_extension`](lean/Grail/Order/Rigidity.lean#L545) |
+| [Tapering tubes](projects/energy/tubes.md) | In a fixed Brinkmann chart the aperture admits a sharp two-point test for forcing focusing on the generic axis. For positive, even, nonincreasing widths the criterion is unbounded R²W(R). | L · [`classification`](theory/Gpt/GravityAuditTubeClassification.lean#L49) |
+| [Optical dissipation](projects/optics/sampling.md) | A two-sided covering test characterises when sampled trace integrals force focusing. | L · [`detects_iff`](theory/Gpt/GravityWitness.lean#L117) |
+| [Tidal eigenvalues](projects/optics/ranks.md) | A classification by spectral rank and six types of control determines when sampled data force conjugate points. | L · [`rank_dichotomy`](theory/Gpt/GravityAuditDichotomy.lean#L37) |
+| [Timelike sampling](projects/energy/boosts.md) | Two sharp square-root thresholds govern transfer from timelike samples to null averages. | L · [`classification`](theory/Gpt/GrailQTheorem.lean#L94) |
+| [Short optical windows](projects/optics/windows.md) | Sharp short-window shear bounds and an exact feasibility test for joint readings. | L · [`exact_iff`](theory/Gpt/RootMarkCriterion.lean#L78) |
+| [Conserved shells](projects/energy/shells.md) | Sharp shell growth costs and recovery from six velocities, or five in the trace-free class. | L · [`classification`](theory/Gpt/GravityAuditPulseFar.lean#L266) |
+| [Array design](projects/plane-waves/arrays.md) | Five suitably placed lines distinguish plane waves with critical error powers seven and five. | L · [`power_classification`](theory/Gpt/GravityLaunchSeparation.lean#L621) |
+| [Decay and moment thresholds](projects/energy/decay.md) | Sharp decay thresholds determine the guaranteed vanishing range of energy moments. | L · [`classification`](theory/Gpt/GrailQGradedTheorem.lean#L32) |
 
 ## Verification
 
-**L** denotes a Lean theorem in the stated mathematical model. [Reproduction steps and proof map](VERIFICATION.md) give the pinned toolchain, exact assumptions, dependency chain and kernel checks. This is a mathematical inverse problem using infinite, exact records.
+**L** denotes a Lean theorem in the stated mathematical model. [Reproduction steps and proof map](VERIFICATION.md) give the pinned toolchain, exact assumptions, dependency chain and kernel checks. The order theorem uses infinite, exact records. [Companion proofs](theory/README.md) use a separate Lean build with the same toolchain and library snapshot.
 
 ## Authorship and review
 
 Project direction and publication decisions belong to [zh3nggg](https://github.com/zh3nggg). OpenAI's Codex agents developed the proofs, the Lean formalisation, the expository text and the independent computational checks. Separate AI-assisted review covered scope, possible counterexamples and relevant prior work. This work has not undergone external peer review.
 
-Corrections, overlooked references and improvements are welcome. See the [correction policy](CORRECTIONS.md) and [references in the paper](projects/plane-waves/order.md#7-scope-and-prior-results).
+Corrections, overlooked references and improvements are welcome. See the [correction policy](CORRECTIONS.md) and [references in the order paper](projects/plane-waves/order.md#7-scope-and-prior-results).
 
 Code is licensed under [Apache 2.0](LICENSE-CODE). Text and figures use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [scope and attribution](LICENSE).
